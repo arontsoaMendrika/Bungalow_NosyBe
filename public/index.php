@@ -70,12 +70,28 @@ Flight::route('POST /devis', function () {
     ]);
 });
 
-// ===== ROUTE /reserver : réservée à la personne B (niveau 3) =====
-//
-//
-// ===== ROUTE /annuler : réservée à la personne A (niveau 3) =====
-//
-//
+Flight::route('POST /reserver', function () {
+    $d = demande();
+    $r = Reservations::reserver(Base::ouvrir(), $d, jourDuFormulaire());
+    if ($r['erreurs']) {
+        page(['saisie' => $d, 'resultat' => Affichage::refus($r['erreurs'])]);
+        return;
+    }
+    page(['message' => ['type' => 'ok', 'texte' => 'Réservation n°' . $r['id'] . ' enregistrée. Acompte versé : ' . Affichage::ar($r['devis']['acompte']) . '.']]);
+});
 
+
+Flight::route('POST /annuler/@id', function ($id) {
+    $r = Annulation::annuler(Base::ouvrir(), (int) $id, jourDuFormulaire());
+    if ($r['erreurs']) {
+        page(['message' => ['type' => 'erreur', 'texte' => implode(' ', $r['erreurs'])]]);
+        return;
+    }
+    $x = $r['resultat'];
+    page(['message' => ['type' => 'ok', 'texte' => sprintf(
+        'Réservation annulée (%d jours avant). Pénalité : %s (%d %%). Remboursement : %s. Reste dû : %s.',
+        $x['jours_avant'], Affichage::ar($x['penalite']), $x['pct'], Affichage::ar($x['remboursement']), Affichage::ar($x['reste_du'])
+    )]]);
+});
 
 Flight::start();

@@ -30,4 +30,10 @@ final class Affichage
     {
         return ['erreurs' => $erreurs, 'lignes' => [], 'detail' => [], 'reservable' => false];
     }
+
+    public static function ar(int $n): string
+    {
+        return number_format($n, 0, ',', ' ') . ' Ar';
+    }
+
 }
