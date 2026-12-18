@@ -63,9 +63,6 @@ Flight::route('POST /devis', function () {
         page(['saisie' => $d, 'resultat' => Affichage::refus($r['erreurs'])]);
         return;
     }
-    // Niveau 1 : pas encore de devis, seulement un message.
-
-    page(['resultat' => Affichage::resultatDevis($r['devis'])]);
     page([
         'saisie' => $d,
         'resultat' => Affichage::resultatDevis($r['devis']),
