@@ -45,4 +45,18 @@ final class Tarif
             ? ['type' => 'fidélité', 'pct' => $pctFidelite]
             : ['type' => 'longue durée', 'pct' => $pctLongue];
     }
+
+    public static function taxe(int $adultes, int $nbNuits): int
+    {
+        return self::TAXE_PAR_ADULTE_NUIT * $adultes * min($nbNuits, self::TAXE_NUITS_MAX);
+    }
+
+    public static function acompte(int $net, string $arrivee, string $jour): int
+    {
+        if (Dates::ecartJours($jour, $arrivee) < 7) {
+            return $net;
+        }
+        $trenteArrondi = intdiv($net * 30 + 99999, 100000) * 1000;
+        return min($net, $trenteArrondi);
+    }
 }
