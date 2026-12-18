@@ -1,0 +1,35 @@
+# Journal d'usage de l'IA individuel
+
+**Nom et prénom :** RKOTONDRATSIMA Mendrika Arontsoa
+**Numéro étudiant :** ETU004081
+**Binôme avec :** Pas de binôme déclaré
+
+## Règle
+
+L'usage d'un assistant IA est **autorisé, à condition de le déclarer** dans ce journal. Vous restez responsable du code livré : vous devez pouvoir l'expliquer et le modifier en séance.
+
+À déclarer : chaque échange qui a influencé le code, les jeux d'essai, la table de décision, les notes ou les réponses aux questions. Une ligne par échange important (pas par message). Si vous n'avez pas utilisé d'IA, écrivez-le en une phrase dans la section « Journal ».
+
+## Mode d'emploi
+
+Copiez ce modèle sous le nom `journal-ia-ETU` suivi de **votre** numéro, par exemple `journal/journal-ia-ETU1234.md`. Chaque personne du binôme tient son propre fichier. Validez-le et poussez-le avec le reste (`git push`) : il fait partie du dépôt public.
+
+## Journal
+
+| N° | Heure | Outil et modèle | Demande (résumé en une phrase) | Réponse : gardée, modifiée ou rejetée | Vos modifications | Vérification faite (jeu d'essai, relecture) | Hash du commit |
+|---|---|---|---|---|---|---|---|
+| 1 | 18/12 11:50 | Copilot SDK dans VS Code | Comparer `distribution_taches (1).md` au dépôt et compléter le journal selon les réalisations vérifiables | Gardée | Journal personnel nettoyé et complété avec les commits alors présents | Historique Git, fichiers du dépôt et branches vérifiés | `238d607` |
+| 2 | 18/12 11:59 | Copilot SDK dans VS Code | Déterminer pourquoi le commit d'affichage des refus n'apparaissait pas dans `dev` | Gardée | Fusion de `feature/affichage-refus` dans `dev` | Historique Git : commit `7a7cfbe` sur la branche, puis fusion `aab172c` dans `dev` | `aab172c` |
+| 3 | 18/12 12:08 | Copilot SDK dans VS Code | Comparer l'avancement du dépôt à la distribution des tâches et mettre à jour le journal avant la question 2 | Gardée | Ajout des commits de niveau 1; essais et étapes non confirmés laissés à vérifier | Historique, branches, auteurs des commits et contenu de `NOTES.md` vérifiés | `8a217e6` |
+| 4 | 18/12 12:33 | Copilot SDK dans VS Code | Exécuter les 15 essais HTTP du niveau 1 et vérifier la borne de 30 nuits | Gardée | Aucun code modifié; résultats des essais ajoutés à `NOTES.md` et au journal | 15/15 essais conformes; date invalide : un seul refus; 30 nuits acceptées | `609864a` |
+
+## Bilan personnel (trois à cinq lignes)
+
+1. Un cas où l'IA s'est trompée, et comment vous l'avez repéré : Aucun cas constaté dans cet échange.
+2. Une chose comprise grâce à elle : Faire la différence entre un commit de tâche et un commit de fusion lors du remplissage du journal.
+3. Une règle (R1 à R15) que vous savez maintenant expliquer sans elle : R3 calcule les places nécessaires avec 1 place par adulte et 1 place supplémentaire pour chaque paire d'enfants.
+
+## Déclaration
+
+- [x] Ce journal est complet : tous les usages de l'IA qui ont influencé mon travail y figurent.
+- [ ] Je peux expliquer l'ensemble du code livré.

@@ -1,0 +1,44 @@
+# Journal de bord individuel
+
+**Nom et prénom :** RKOTONDRATSIMA Mendrika Arontsoa
+**Numéro étudiant :** ETU004081
+**Binôme avec :**  Pas de binôme déclaré
+
+## Mode d'emploi
+
+1. Copiez ce modèle sous le nom `journal-ETU` suivi de **votre** numéro, par exemple `journal/journal-ETU1234.md`. Chaque personne du binôme tient **son propre** journal : deux fichiers, aucun conflit à la fusion.
+2. Remplissez-le **au fil du travail**, une ligne par commit important (au moins un par tâche, et un par relecture croisée).
+3. Le hash s'obtient avec `git log --oneline` : recopiez les 7 premiers caractères du commit qui contient le travail décrit. Il n'est connu qu'après le commit : ajoutez-le au journal, puis validez le journal dans le commit suivant.
+4. Validez et poussez le fichier avec le reste (`git push`) : il fait partie du dépôt public.
+
+Messages de commit : une phrase courte en français, à l'infinitif ou au nom. Exemple : `Ajout du contrôle de capacité`.
+
+## Journal
+
+| N° | Date et heure | Niveau | Tâche réalisée | Hash du commit | Jeu d'essai vérifié | Remarque |
+|---|---|---|---|---|---|---|
+| 1 | 18/12 11:11 | Préparation | Préparation des zones de routes et de `POST /devis` | `ab8e7bb` | À confirmer | Zones `/reserver` et `/annuler` réservées aux tâches du niveau 3 |
+| 2 | 18/12 11:28 | Préparation | Création des journaux personnel et d'usage de l'IA | `2a904da` | Sans objet | Création initiale des deux journaux |
+| 3 | 18/12 11:34 | 1 | Ajout du contrôle de validation R1, R3 et R4 dans `Validation.php` | `db5daa8` | 15 essais du niveau 1 réussis sur 15; date invalide : un seul refus | Vérifie bungalow, dates, durée, adultes, enfants et capacité |
+| 4 | 18/12 11:54 | Préparation | Mise à jour des journaux personnels sur leur branche dédiée | `238d607` | Sans objet | Commit de `feature/journal-ETU004081` |
+| 5 | 18/12 11:57 | 1 | Ajout de `Affichage::refus` | `7a7cfbe` | Inclus dans les 15 essais du niveau 1 : 15/15 réussis | Branche `feature/affichage-refus`, fusionnée dans `dev` |
+| 6 | 18/12 12:01 | 1 | Ajout du contrôle de disponibilité R2 par requête SQL | `2915f8b` | Inclus dans les 15 essais du niveau 1 : 15/15 réussis | Branche `feature/disponibilite`, fusionnée dans `dev` |
+| 7 | 18/12 12:03 | 1 | Assemblage des contrôles de validité et de disponibilité dans `Devisateur` | `4b6dc8b` | Inclus dans les 15 essais du niveau 1 : 15/15 réussis | Branche `feature/devisateur-n1`, fusionnée dans `dev` |
+
+## Relectures croisées
+
+À la fin de chaque niveau, relisez le code de votre binôme et notez ici une remarque.
+
+| Niveau | Hash relu | Remarque faite à l'autre | Suite donnée (hash) |
+|---|---|---|---|
+| 1 | | | |
+| 2 | | | |
+| 3 | | | |
+
+## Étiquettes de fin de niveau posées par moi
+
+| Niveau | Étiquette Git | Hash |
+|---|---|---|
+| 1 | `niveau-1` | |
+| 2 | `niveau-2` | |
+| 3 | `niveau-3` | |
