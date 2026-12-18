@@ -8,10 +8,10 @@
 
 | Niveau | Tâches prises en charge seul | État dans le dépôt |
 |---|---|---|
-| 1 | Validation R1, R3, R4; affichage des refus; disponibilité R2; assemblage niveau 1 dans `Devisateur` | Implémenté dans `dev`; essais du niveau à exécuter/confirmer |
-| 2 | Saisons, tarifs, calcul et affichage du devis | À faire |
-| 3 | Annulation, réservation sûre et concurrence | À faire |
-| Bonus | Déclencheur SQL et prochaine arrivée libre | À faire |
+| 1 | Validation R1, R3, R4; affichage des refus; disponibilité R2; assemblage dans `Devisateur` | Implémenté; 15/15 essais consignés |
+| 2 | Saisons, tarifs, calcul et affichage du devis | Implémenté; 12/12 essais consignés; tag `niveau-2` |
+| 3 | Annulation, réservation sûre, concurrence et réponses Q5–Q7 | Implémenté et fusionné dans `main`; tag `niveau-3`. L'utilisateur confirme que les essais navigateur fonctionnent; les cas et résultats détaillés ne sont pas tous consignés. |
+| Bonus | Déclencheur SQL anti-chevauchement (bonus B); prochaine arrivée libre (bonus A) | Bonus B dans `dev` et vérifié sur une base SQLite temporaire; bonus A non réalisé |
 
 ## Architecture actuelle
 
@@ -21,9 +21,14 @@
 | `Dates` | Valide et manipule les dates et les nuits (fourni). |
 | `Validation` | Contrôle les dates, la durée, le nombre d'adultes, les enfants et la capacité (R1, R3, R4). |
 | `Disponibilite` | Compte par une requête SQL les réservations confirmées et les fermetures qui chevauchent la période (R2). |
-| `Devisateur` | Cherche le bungalow, exécute les contrôles de validité et de disponibilité; le calcul du devis reste à faire. |
-| `Affichage` | Prépare les données de refus pour la vue, sans appliquer de règle métier. |
-| `public/index.php` | Routes Flight et lecture des données du formulaire. |
+| `Saison`, `Tarif` | Calculent les règles de saison, les prix, remises, taxe et acompte (R5–R12). |
+| `Devisateur` | Assemble les validations, la disponibilité et le calcul du devis. |
+| `Annulation` | Calcule les pénalités et annule logiquement une réservation (R13, R14). |
+| `Reservations` | Vérifie puis enregistre une réservation dans une transaction `BEGIN IMMEDIATE` (R15). |
+| `Affichage` | Prépare les données de refus et formate les montants pour la vue. |
+| `public/index.php` | Routes Flight pour le devis, la réservation et l'annulation. |
+| `concurrence.php` | Démontre le risque de double réservation sans verrou et son refus avec transaction. |
+| `bonus-declencheur.sql` | Ajoute un déclencheur SQLite qui refuse un `INSERT` confirmé chevauchant une réservation existante. |
 
 ## Cas limites repérés
 
@@ -40,7 +45,7 @@ Les 15 essais du niveau 1 ont été rejoués le 18/12/2026 par requêtes HTTP `c
 
 ## Table de décision de l'annulation
 
-Table prévue par les règles R13 et R14. La fonctionnalité d'annulation n'est pas encore implémentée dans le dépôt.
+Table des règles R13 et R14; elle est implémentée dans `src/Annulation.php`.
 
 | Pénalité | Hors haute saison | Haute saison (nuit d'arrivée) |
 |---|---|---|
@@ -50,6 +55,13 @@ Table prévue par les règles R13 et R14. La fonctionnalité d'annulation n'est 
 | 100 % | 0 à 1 jour ou arrivée dépassée | 0 à 3 jours ou arrivée dépassée |
 
 La saison est déterminée par la nuit d'arrivée. Les bornes à tester sont 14, 7 et 2 jours hors haute saison, puis 28, 14 et 4 jours en haute saison.
+
+## Vérifications du niveau 3 et du bonus
+
+- **Annulation et réservation dans le navigateur (4.7) :** l'utilisateur confirme que les essais navigateur fonctionnent. Les dates, cas exécutés et montants observés n'ayant pas été détaillés, ils ne sont pas présentés ici comme une vérification individuelle de chaque ligne du sujet.
+- **Concurrence (4.5) :** l'utilisateur a exécuté `php concurrence.php`. Résultat observé : sans verrou, 2 réservations; avec `BEGIN IMMEDIATE`, la demande B est refusée pendant la transaction A, puis refusée comme occupée après son `COMMIT`; une seule réservation reste.
+- **Déclencheur SQL (bonus B) :** vérifié sur une base temporaire neuve avec `schema.sql`, `seed.sql` et `bonus-declencheur.sql`. Le premier `INSERT` de test est conservé; le second, qui chevauche le premier, échoue avec `CHEVAUCHEMENT`; une requête de contrôle trouve une seule ligne de test. Le code de sortie non nul correspond au rejet attendu par le déclencheur.
+- Le tag `niveau-3` (`473f5a0`) marque la livraison du niveau 3 dans `main`. Le commit du bonus B (`d63c4d2`) a été fusionné ensuite dans `dev`; il n'est pas inclus dans ce tag. Le bonus A, prochaine arrivée libre, reste à faire.
 
 ## Réponses aux questions
 
