@@ -26,6 +26,8 @@ Copiez ce modèle sous le nom `journal-ia-ETU` suivi de **votre** numéro, par e
 | 6 | 18/12 13:05 | Copilot SDK dans VS Code | Mettre à jour les journaux à partir des ajouts R11-R12 et du calcul complet dans `Devisateur` | Gardée | Ajout des commits `1372e7a` et `fe00771`; essais non attestés et affichage 3.6 laissés en attente | Historique Git, `Tarif.php`, `Devisateur.php` et route `/devis` vérifiés | `5217424` |
 | 7 | 18/12 13:16 | Copilot SDK dans VS Code | Aider à exécuter les cas 3.7 du niveau 2 et vérifier les journaux selon les résultats | Gardée | Exécution des cas A–H et des 3 tests de séjour minimal; suppression d'un appel `page()` en double | 12/12 cas réussis, valeurs de devis conformes et une seule page HTML par réponse | `0d04efb` |
 | 8 | 18/12 13:39 | Copilot SDK dans VS Code | Rédiger dans `NOTES.md` les réponses aux questions 3 et 4 de la section 3.7bis | Gardée | Ajout d'explications sur les remises et la taxe de séjour | Réponse comparée aux règles R9 à R11 et aux exemples du sujet | `41a151e` |
+| 9 | 18/12 13:48 | Copilot SDK dans VS Code | Retirer les trailers Copilot de l'historique Git publié | Gardée | Réécriture des branches et tags; actualisation des hashes du journal | Aucun trailer restant dans l'historique; contributeur vérifié avec `git shortlog`; refs distantes vérifiées | `44c62d1` |
+| 10 | 18/12 14:15 | Copilot SDK dans VS Code | Compléter les journaux selon l'état actuel du niveau 3 sans créer de commit ni faire de merge | Gardée | Ajout des commits 4.1–4.4 déjà présents dans `dev`; tests et tâches non confirmés laissés à faire | Historique Git vérifié; aucun résultat de test 4.5/4.7 ni tag 3 attesté | À compléter après commit |
 
 ## Bilan personnel (trois à cinq lignes)
 

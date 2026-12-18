@@ -24,15 +24,20 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 | 5 | 18/12 11:57 | 1 | Ajout de `Affichage::refus` | `1f976e4` | Inclus dans les 15 essais du niveau 1 : 15/15 réussis | Branche `feature/affichage-refus`, fusionnée dans `dev` |
 | 6 | 18/12 12:01 | 1 | Ajout du contrôle de disponibilité R2 par requête SQL | `223b111` | Inclus dans les 15 essais du niveau 1 : 15/15 réussis | Branche `feature/disponibilite`, fusionnée dans `dev` |
 | 7 | 18/12 12:03 | 1 | Assemblage des contrôles de validité et de disponibilité dans `Devisateur` | `c85cd03` | Inclus dans les 15 essais du niveau 1 : 15/15 réussis | Branche `feature/devisateur-n1`, fusionnée dans `dev` |
-| 8 | 18/12 12:36 | 1 | Consignation des résultats des essais du niveau 1 dans `NOTES.md` | `fabcc6b` | 15 essais réussis sur 15; borne de 30 nuits vérifiée en plus | Résultats HTTP consignés dans les notes |
-| 9 | 18/12 12:44 | 2 | Ajout des saisons, du coefficient week-end et du prix par nuit (R5, R6) | `8c2a15b` | Cas 3.7 A–H et séjour minimal : 12/12 réussis | Branche `feature/saisons-prix`, fusionnée dans `dev` |
-| 10 | 18/12 12:48 | 2 | Ajout du calcul du séjour minimal (R7) | `602d836` | Cas 3.7 A–H et séjour minimal : 12/12 réussis | Branche `feature/sejour-minimal`, fusionnée dans `dev` |
-| 11 | 18/12 12:51 | 2 | Ajout des remises de durée et de fidélité (R8 à R10) | `fdff2a6` | Cas 3.7 A–H et séjour minimal : 12/12 réussis | Branche `feature/remises`, fusionnée dans `dev` |
-| 12 | 18/12 12:57 | 2 | Ajout de la taxe de séjour et du calcul de l'acompte (R11, R12) | `1372e7a` | Cas 3.7 A–H et séjour minimal : 12/12 réussis | Branche `feature/taxe-acompte`, fusionnée dans `dev` |
-| 13 | 18/12 13:02 | 2 | Assemblage du calcul complet du devis dans `Devisateur` | `fe00771` | Cas 3.7 A–H et séjour minimal : 12/12 réussis | Branche `feature/devis-complet`, fusionnée dans `dev` |
-| 14 | 18/12 13:13 | 2 | Affichage du devis complet dans la route `/devis` | `2522908` | Cas 3.7 : 12/12 réussis après correction du double rendu | Branche `feature/affichage-devis`, fusionnée dans `dev` |
-| 15 | 18/12 13:16 | 2 | Suppression du second rendu de la page de devis | `1229d1b` | Cas 3.7 : 12/12 réussis; une seule page HTML par réponse | Branche `feature/correction-affichage-devis`, fusionnée dans `dev` |
-| 16 | 18/12 13:39 | 2 | Réponse aux questions 3 et 4 dans `NOTES.md` | `41a151e` | Relecture des règles R9 à R11 et des exemples C et E | Explication des remises non cumulables/non applicables et du calcul de la taxe |
+| 8 | 18/12 12:08 | 3 | Préparation de la table de décision pour les pénalités d'annulation (R13, R14) | `2b8f0f1` | Table ajoutée à `NOTES.md`; jeux d'essai 4.7 à exécuter ou à consigner | Seuils normaux et haute saison; décision fondée sur la nuit d'arrivée |
+| 9 | 18/12 12:36 | 1 | Consignation des résultats des essais du niveau 1 dans `NOTES.md` | `fabcc6b` | 15 essais réussis sur 15; borne de 30 nuits vérifiée en plus | Résultats HTTP consignés dans les notes |
+| 10 | 18/12 12:44 | 2 | Ajout des saisons, du coefficient week-end et du prix par nuit (R5, R6) | `8c2a15b` | Cas 3.7 A–H et séjour minimal : 12/12 réussis | Branche `feature/saisons-prix`, fusionnée dans `dev` |
+| 11 | 18/12 12:48 | 2 | Ajout du calcul du séjour minimal (R7) | `602d836` | Cas 3.7 A–H et séjour minimal : 12/12 réussis | Branche `feature/sejour-minimal`, fusionnée dans `dev` |
+| 12 | 18/12 12:51 | 2 | Ajout des remises de durée et de fidélité (R8 à R10) | `fdff2a6` | Cas 3.7 A–H et séjour minimal : 12/12 réussis | Branche `feature/remises`, fusionnée dans `dev` |
+| 13 | 18/12 12:57 | 2 | Ajout de la taxe de séjour et du calcul de l'acompte (R11, R12) | `1372e7a` | Cas 3.7 A–H et séjour minimal : 12/12 réussis | Branche `feature/taxe-acompte`, fusionnée dans `dev` |
+| 14 | 18/12 13:02 | 2 | Assemblage du calcul complet du devis dans `Devisateur` | `fe00771` | Cas 3.7 A–H et séjour minimal : 12/12 réussis | Branche `feature/devis-complet`, fusionnée dans `dev` |
+| 15 | 18/12 13:13 | 2 | Affichage du devis complet dans la route `/devis` | `2522908` | Cas 3.7 : 12/12 réussis après correction du double rendu | Branche `feature/affichage-devis`, fusionnée dans `dev` |
+| 16 | 18/12 13:16 | 2 | Suppression du second rendu de la page de devis | `1229d1b` | Cas 3.7 : 12/12 réussis; une seule page HTML par réponse | Branche `feature/correction-affichage-devis`, fusionnée dans `dev` |
+| 17 | 18/12 13:39 | 2 | Réponse aux questions 3 et 4 dans `NOTES.md` | `41a151e` | Relecture des règles R9 à R11 et des exemples C et E | Explication des remises non cumulables/non applicables et du calcul de la taxe |
+| 18 | 18/12 13:48 | Maintenance Git | Retrait des trailers Copilot de l'historique publié | `44c62d1` | Aucun jeu métier exécuté | Historique des branches et tags réécrit; hashes des journaux actualisés |
+| 19 | 18/12 13:58 | 3 | Calcul de la pénalité d'annulation (R13, R14) | `8d35c01` | Seuils de 14/7/2 et 28/14/4 jours : essais 4.7 non consignés | Branche `feature/penalite-annulation`, fusionnée dans `dev` par `639d01d` |
+| 20 | 18/12 14:02 | 3 | Annulation logique et route `POST /annuler/@id` | `12399bc` | Refus et calculs de remboursement : essais 4.7 non consignés | Branche `feature/annulation-route`, fusionnée dans `dev` par `61ee473` |
+| 21 | 18/12 14:13 | 3 | Réservation sûre avec `BEGIN IMMEDIATE` et route `POST /reserver` | `faaa99c` | Doublon et concurrence : essais 4.5/4.7 non consignés; `concurrence.php` absent | Branche `feature/reservation-sure`, fusionnée dans `dev` par `5c04841` |
 
 ## Relectures croisées
 
@@ -40,14 +45,14 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 
 | Niveau | Hash relu | Remarque faite à l'autre | Suite donnée (hash) |
 |---|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
+| 1 | Sans binôme | Non effectuée : travail individuel | — |
+| 2 | Sans binôme | Non effectuée : travail individuel | — |
+| 3 | Sans binôme | Non effectuée : travail individuel | — |
 
 ## Étiquettes de fin de niveau posées par moi
 
 | Niveau | Étiquette Git | Hash |
 |---|---|---|
 | 1 | `niveau-1` | `442557f` |
-| 2 | `niveau-2` | |
+| 2 | `niveau-2` | `9098727` |
 | 3 | `niveau-3` | |
