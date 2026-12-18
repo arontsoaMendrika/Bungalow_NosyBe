@@ -36,4 +36,26 @@ final class Saison
     {
         return intdiv($prixBase * self::coefficient($nuit) * self::coefficientWeekEnd($nuit) + 5000, 10000);
     }
+
+    public static function contientHaute(array $nuits): bool
+    {
+        foreach ($nuits as $n) {
+            if (self::estHaute($n)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public static function sejourMinimal(array $nuits): int
+    {
+        foreach ($nuits as $n) {
+            $md = substr($n, 5);
+            if ($md >= '12-24' || $md <= '01-01') {
+                return 5;
+            }
+        }
+        return self::contientHaute($nuits) ? 3 : 1;
+    }
+
 }
