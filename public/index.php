@@ -70,10 +70,17 @@ Flight::route('POST /devis', function () {
     ]);
 });
 
-// ===== ROUTE /reserver : réservée à la personne B (niveau 3) =====
+Flight::route('POST /reserver', function () {
+    $d = demande();
+    $r = Reservations::reserver(Base::ouvrir(), $d, jourDuFormulaire());
+    if ($r['erreurs']) {
+        page(['saisie' => $d, 'resultat' => Affichage::refus($r['erreurs'])]);
+        return;
+    }
+    page(['message' => ['type' => 'ok', 'texte' => 'Réservation n°' . $r['id'] . ' enregistrée. Acompte versé : ' . Affichage::ar($r['devis']['acompte']) . '.']]);
+});
 
 
-// ===== ROUTE /annuler : réservée à la personne A (niveau 3) =====
 Flight::route('POST /annuler/@id', function ($id) {
     $r = Annulation::annuler(Base::ouvrir(), (int) $id, jourDuFormulaire());
     if ($r['erreurs']) {
@@ -86,7 +93,5 @@ Flight::route('POST /annuler/@id', function ($id) {
         $x['jours_avant'], Affichage::ar($x['penalite']), $x['pct'], Affichage::ar($x['remboursement']), Affichage::ar($x['reste_du'])
     )]]);
 });
-
-
 
 Flight::start();
