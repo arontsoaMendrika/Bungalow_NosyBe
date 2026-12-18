@@ -42,7 +42,8 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 | 23 | 18/12 14:30 | 3 | Réponses aux questions 5, 6 et 7 dans `NOTES.md` | `110cf5d` | Relecture des seuils R13–R14, de la suppression logique et du verrouillage R15 | Réponses ajoutées et fusionnées dans `dev` |
 | 24 | 18/12 15:19 | 3 | Vérification des essais d'annulation et de réservation dans le navigateur | — (essais manuels) | L'utilisateur confirme que les essais navigateur fonctionnent; scénarios et résultats individuels non détaillés | Confirmation utilisateur; ne constitue pas un relevé chiffré de chaque cas 4.7 |
 | 25 | 18/12 15:34 | Bonus B | Ajout du déclencheur SQL anti-chevauchement | `d63c4d2` | Test SQLite temporaire : premier INSERT accepté, second refusé avec `CHEVAUCHEMENT`; une ligne de test conservée | Branche `feature/bonus-declencheur`, fusionnée dans `dev` par `9eec86e` |
-| 26 | 18/12 15:36 | Documentation | Mise à jour des journaux selon l'état du niveau 3 et du bonus | À renseigner après commit | État et validations consignés sans inventer les détails manquants | `git diff --check`; hashes contrôlés |
+| 26 | 18/12 15:36 | Documentation | Mise à jour des journaux selon l'état du niveau 3 et du bonus | `6841cca` | État et validations consignés sans inventer les détails manquants | `git diff --check`; hashes contrôlés |
+| 27 | 18/12 16:18 | Captures | Ajout des captures du devis, des refus, de l'annulation, de la réservation, de la concurrence et du déclencheur | `ceadd75` | Captures enregistrées dans `captures/` | Branche `feature/captures`, fusionnée dans `dev` par `75f18c0` |
 
 ## Relectures croisées
 
