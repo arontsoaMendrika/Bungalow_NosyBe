@@ -28,6 +28,8 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 | 9 | 18/12 12:44 | 2 | Ajout des saisons, du coefficient week-end et du prix par nuit (R5, R6) | `64da6c8` | Essais du niveau 2 à confirmer | Branche `feature/saisons-prix`, fusionnée dans `dev` |
 | 10 | 18/12 12:48 | 2 | Ajout du calcul du séjour minimal (R7) | `23bfc48` | Essais du niveau 2 à confirmer | Branche `feature/sejour-minimal`, fusionnée dans `dev` |
 | 11 | 18/12 12:51 | 2 | Ajout des remises de durée et de fidélité (R8 à R10) | `5590112` | Essais du niveau 2 à confirmer | Branche `feature/remises`, fusionnée dans `dev` |
+| 12 | 18/12 12:57 | 2 | Ajout de la taxe de séjour et du calcul de l'acompte (R11, R12) | `33d1dad` | Essais du niveau 2 à confirmer | Branche `feature/taxe-acompte`, fusionnée dans `dev` |
+| 13 | 18/12 13:02 | 2 | Assemblage du calcul complet du devis dans `Devisateur` | `92476b8` | Essais du niveau 2 à confirmer | Branche `feature/devis-complet`, fusionnée dans `dev`; affichage du devis (3.6) reste à faire |
 
 ## Relectures croisées
 
