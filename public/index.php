@@ -4,7 +4,11 @@ declare(strict_types=1);
 // Lancer : php -S localhost:8000 -t public   (depuis le dossier du projet)
 require __DIR__ . '/../vendor/autoload.php';
 
+use Bungalows\Affichage;
+use Bungalows\Annulation;
 use Bungalows\Base;
+use Bungalows\Devisateur;
+use Bungalows\Reservations;
 
 Flight::set('flight.views.path', __DIR__ . '/../app/views');
 
@@ -52,9 +56,23 @@ function jourDuFormulaire(): string
 
 Flight::route('GET /', fn () => page());
 
-// À AJOUTER PAR VOUS (voir tp-etudiant.md) :
-//   POST /devis          calcule et affiche le devis, ou les refus
-//   POST /reserver       enregistre la réservation
-//   POST /annuler/@id    annule une réservation
+Flight::route('POST /devis', function () {
+    $d = demande();
+    $r = Devisateur::evaluer(Base::ouvrir(), $d, jourDuFormulaire());
+    if ($r['erreurs']) {
+        page(['saisie' => $d, 'resultat' => Affichage::refus($r['erreurs'])]);
+        return;
+    }
+    // Niveau 1 : pas encore de devis, seulement un message.
+    page(['saisie' => $d, 'message' => ['type' => 'ok', 'texte' => 'Demande acceptable.']]);
+});
+
+// ===== ROUTE /reserver : réservée à la personne B (niveau 3) =====
+//
+//
+// ===== ROUTE /annuler : réservée à la personne A (niveau 3) =====
+//
+//
+
 
 Flight::start();
