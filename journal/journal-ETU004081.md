@@ -25,11 +25,13 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 | 6 | 18/12 12:01 | 1 | Ajout du contrôle de disponibilité R2 par requête SQL | `2915f8b` | Inclus dans les 15 essais du niveau 1 : 15/15 réussis | Branche `feature/disponibilite`, fusionnée dans `dev` |
 | 7 | 18/12 12:03 | 1 | Assemblage des contrôles de validité et de disponibilité dans `Devisateur` | `4b6dc8b` | Inclus dans les 15 essais du niveau 1 : 15/15 réussis | Branche `feature/devisateur-n1`, fusionnée dans `dev` |
 | 8 | 18/12 12:36 | 1 | Consignation des résultats des essais du niveau 1 dans `NOTES.md` | `609864a` | 15 essais réussis sur 15; borne de 30 nuits vérifiée en plus | Résultats HTTP consignés dans les notes |
-| 9 | 18/12 12:44 | 2 | Ajout des saisons, du coefficient week-end et du prix par nuit (R5, R6) | `64da6c8` | Essais du niveau 2 à confirmer | Branche `feature/saisons-prix`, fusionnée dans `dev` |
-| 10 | 18/12 12:48 | 2 | Ajout du calcul du séjour minimal (R7) | `23bfc48` | Essais du niveau 2 à confirmer | Branche `feature/sejour-minimal`, fusionnée dans `dev` |
-| 11 | 18/12 12:51 | 2 | Ajout des remises de durée et de fidélité (R8 à R10) | `5590112` | Essais du niveau 2 à confirmer | Branche `feature/remises`, fusionnée dans `dev` |
-| 12 | 18/12 12:57 | 2 | Ajout de la taxe de séjour et du calcul de l'acompte (R11, R12) | `33d1dad` | Essais du niveau 2 à confirmer | Branche `feature/taxe-acompte`, fusionnée dans `dev` |
-| 13 | 18/12 13:02 | 2 | Assemblage du calcul complet du devis dans `Devisateur` | `92476b8` | Essais du niveau 2 à confirmer | Branche `feature/devis-complet`, fusionnée dans `dev`; affichage du devis (3.6) reste à faire |
+| 9 | 18/12 12:44 | 2 | Ajout des saisons, du coefficient week-end et du prix par nuit (R5, R6) | `64da6c8` | Cas 3.7 A–H et séjour minimal : 12/12 réussis | Branche `feature/saisons-prix`, fusionnée dans `dev` |
+| 10 | 18/12 12:48 | 2 | Ajout du calcul du séjour minimal (R7) | `23bfc48` | Cas 3.7 A–H et séjour minimal : 12/12 réussis | Branche `feature/sejour-minimal`, fusionnée dans `dev` |
+| 11 | 18/12 12:51 | 2 | Ajout des remises de durée et de fidélité (R8 à R10) | `5590112` | Cas 3.7 A–H et séjour minimal : 12/12 réussis | Branche `feature/remises`, fusionnée dans `dev` |
+| 12 | 18/12 12:57 | 2 | Ajout de la taxe de séjour et du calcul de l'acompte (R11, R12) | `33d1dad` | Cas 3.7 A–H et séjour minimal : 12/12 réussis | Branche `feature/taxe-acompte`, fusionnée dans `dev` |
+| 13 | 18/12 13:02 | 2 | Assemblage du calcul complet du devis dans `Devisateur` | `92476b8` | Cas 3.7 A–H et séjour minimal : 12/12 réussis | Branche `feature/devis-complet`, fusionnée dans `dev` |
+| 14 | 18/12 13:13 | 2 | Affichage du devis complet dans la route `/devis` | `1cb623f` | Cas 3.7 : 12/12 réussis après correction du double rendu | Branche `feature/affichage-devis`, fusionnée dans `dev` |
+| 15 | 18/12 13:16 | 2 | Suppression du second rendu de la page de devis | `bb652fa` | Cas 3.7 : 12/12 réussis; une seule page HTML par réponse | Branche `feature/correction-affichage-devis`, fusionnée dans `dev` |
 
 ## Relectures croisées
 
