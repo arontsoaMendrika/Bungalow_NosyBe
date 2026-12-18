@@ -32,6 +32,7 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 | 13 | 18/12 13:02 | 2 | Assemblage du calcul complet du devis dans `Devisateur` | `92476b8` | Cas 3.7 A–H et séjour minimal : 12/12 réussis | Branche `feature/devis-complet`, fusionnée dans `dev` |
 | 14 | 18/12 13:13 | 2 | Affichage du devis complet dans la route `/devis` | `1cb623f` | Cas 3.7 : 12/12 réussis après correction du double rendu | Branche `feature/affichage-devis`, fusionnée dans `dev` |
 | 15 | 18/12 13:16 | 2 | Suppression du second rendu de la page de devis | `bb652fa` | Cas 3.7 : 12/12 réussis; une seule page HTML par réponse | Branche `feature/correction-affichage-devis`, fusionnée dans `dev` |
+| 16 | 18/12 13:39 | 2 | Réponse aux questions 3 et 4 dans `NOTES.md` | À renseigner après le commit | Relecture des règles R9 à R11 et des exemples C et E | Explication des remises non cumulables/non applicables et du calcul de la taxe |
 
 ## Relectures croisées
 
