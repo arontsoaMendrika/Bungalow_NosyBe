@@ -2,7 +2,7 @@
 
 **Nom et prénom :** RKOTONDRATSIMA Mendrika Arontsoa
 **Numéro étudiant :** ETU004081
-**Binôme avec :**  Pas de binome
+**Binôme avec :**  Pas de binôme déclaré
 
 ## Mode d'emploi
 
@@ -17,10 +17,9 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 
 | N° | Date et heure | Niveau | Tâche réalisée | Hash du commit | Jeu d'essai vérifié | Remarque |
 |---|---|---|---|---|---|---|
-| 0 | *(exemple)* 18/12 10h50 | 1 | Contrôle de capacité (R3) | `a1b2c3d` | Vanille 2/5 : refus | Oubli de l'arrondi supérieur, corrigé |
-| 1 | | | | | | |
-| 2 | | | | | | |
-| 3 | | | | | | |
+| 1 | 18/12 11:11 | Préparation | Préparation des zones de routes et de `POST /devis` | `ab8e7bb` | Page d'accueil vérifiée au lancement | Zones `/reserver` et `/annuler` préparées pour les tâches du niveau 3 |
+| 2 | 18/12 11:28 | Préparation | Création des journaux personnel et d'usage de l'IA | `2a904da` | Fichiers présents dans `journal/` | Journal complété au fil du travail |
+| 3 | 18/12 11:34 | 1 | Ajout du contrôle de validation R1, R3 et R4 dans `Validation.php` | `db5daa8` | Validation manuelle des données invalides | Vérifie bungalow, dates, durée, adulte, enfants et capacité |
 
 ## Relectures croisées
 
