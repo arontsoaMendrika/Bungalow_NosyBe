@@ -17,9 +17,13 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 
 | N° | Date et heure | Niveau | Tâche réalisée | Hash du commit | Jeu d'essai vérifié | Remarque |
 |---|---|---|---|---|---|---|
-| 1 | 18/12 11:11 | Préparation | Préparation des zones de routes et de `POST /devis` | `ab8e7bb` | Page d'accueil vérifiée au lancement | Zones `/reserver` et `/annuler` préparées pour les tâches du niveau 3 |
-| 2 | 18/12 11:28 | Préparation | Création des journaux personnel et d'usage de l'IA | `2a904da` | Fichiers présents dans `journal/` | Journal complété au fil du travail |
-| 3 | 18/12 11:34 | 1 | Ajout du contrôle de validation R1, R3 et R4 dans `Validation.php` | `db5daa8` | Validation manuelle des données invalides | Vérifie bungalow, dates, durée, adulte, enfants et capacité |
+| 1 | 18/12 11:11 | Préparation | Préparation des zones de routes et de `POST /devis` | `ab8e7bb` | À confirmer | Zones `/reserver` et `/annuler` réservées aux tâches du niveau 3 |
+| 2 | 18/12 11:28 | Préparation | Création des journaux personnel et d'usage de l'IA | `2a904da` | Sans objet | Création initiale des deux journaux |
+| 3 | 18/12 11:34 | 1 | Ajout du contrôle de validation R1, R3 et R4 dans `Validation.php` | `db5daa8` | Essais du niveau 1 à confirmer; résultats non consignés dans Git | Vérifie bungalow, dates, durée, adultes, enfants et capacité |
+| 4 | 18/12 11:54 | Préparation | Mise à jour des journaux personnels sur leur branche dédiée | `238d607` | Sans objet | Commit de `feature/journal-ETU004081` |
+| 5 | 18/12 11:57 | 1 | Ajout de `Affichage::refus` | `7a7cfbe` | Essais du niveau 1 à confirmer; résultats non consignés dans Git | Branche `feature/affichage-refus`, fusionnée dans `dev` |
+| 6 | 18/12 12:01 | 1 | Ajout du contrôle de disponibilité R2 par requête SQL | `2915f8b` | Essais du niveau 1 à confirmer; résultats non consignés dans Git | Branche `feature/disponibilite`, fusionnée dans `dev` |
+| 7 | 18/12 12:03 | 1 | Assemblage des contrôles de validité et de disponibilité dans `Devisateur` | `4b6dc8b` | Essais du niveau 1 à confirmer; résultats non consignés dans Git | Branche `feature/devisateur-n1`, fusionnée dans `dev` |
 
 ## Relectures croisées
 
