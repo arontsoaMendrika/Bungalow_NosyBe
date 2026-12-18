@@ -27,16 +27,16 @@
 
 ## Cas limites repérés
 
-Les décisions ci-dessous correspondent au code actuellement présent. Les essais d'exécution du niveau 1 restent à faire ou à consigner.
+Les 15 essais du niveau 1 ont été rejoués le 18/12/2026 par requêtes HTTP `curl` sur `POST /devis` avec la date simulée `2026-12-18` : **15 réussis, 0 échec**. Le cas de date invalide affiche un seul refus. Un essai complémentaire confirme également qu'un séjour de 30 nuits est accepté.
 
 | N° | Exigence | Cas limite | Décision prise | Comment vérifié |
 |---|---|---|---|---|
-| 1 | R1 | Date impossible, par exemple `2027-02-30` | Refuser la date invalide et ne pas afficher d'autres erreurs de séjour. | Lecture de `Dates::lire` et `Validation::controler`; essai HTTP à exécuter. |
-| 2 | R2 | Un séjour se termine le jour où le suivant commence (`2027-01-14`) | Les périodes sont adjacentes, sans nuit commune; la nouvelle arrivée est permise. | Comparaisons strictes dans `Disponibilite`; essai sur les réservations de démonstration à exécuter. |
-| 3 | R2 | La fermeture de Vanille se termine le `2027-03-08` | La fin de fermeture est exclue : une arrivée le 8 mars est permise, mais pas une nuit du 7 mars. | Bornes `debut < depart` et `fin > arrivee` dans `Disponibilite`; essais à exécuter. |
-| 4 | R3 | 1 adulte et 3 enfants | Les enfants comptent pour `arrondi supérieur(3 / 2)`, donc 3 places au total; la capacité doit être respectée. | Lecture de `placesOccupees`; essai de capacité à exécuter. |
-| 5 | R4 | Séjour de 30 nuits puis de 31 nuits | 30 nuits est accepté sur ce critère; 31 nuits est refusé. | Limite `NUITS_MAX` et comparaison dans `Validation`; essais à exécuter. |
-| 6 | R4 | Départ égal ou antérieur à l'arrivée | Refuser : un séjour doit contenir au moins une nuit et le départ doit être après l'arrivée. | Condition `depart <= arrivee` dans `Validation`; essai à exécuter. |
+| 1 | R1 | Date impossible, par exemple `2027-02-30` | Refuser la date invalide et ne pas afficher d'autres erreurs de séjour. | Essai n° 5 : réponse HTTP avec un seul élément `<li>` contenant « date d'arrivée invalide ». |
+| 2 | R2 | Un séjour se termine le jour où le suivant commence (`2027-01-14`) | Les périodes sont adjacentes, sans nuit commune; la nouvelle arrivée est permise. | Essai n° 12 : « Demande acceptable. » |
+| 3 | R2 | La fermeture de Vanille se termine le `2027-03-08` | La fin de fermeture est exclue : une arrivée le 8 mars est permise, mais pas une nuit du 7 mars. | Essais n° 13 et 15 : refus pendant la fermeture; arrivée le 8 mars acceptée. |
+| 4 | R3 | 2 adultes et 5 enfants dans Vanille | Les enfants comptent pour `arrondi supérieur(5 / 2)`, donc 5 places au total; la demande dépasse la capacité de 4. | Essai n° 3 : refus pour capacité. |
+| 5 | R4 | Séjour de 30 nuits puis de 31 nuits | 30 nuits est accepté; 31 nuits est refusé. | Essai complémentaire : 30 nuits accepté; essai n° 7 : 31 nuits refusé. |
+| 6 | R4 | Départ égal à l'arrivée | Refuser : un séjour doit contenir au moins une nuit et le départ doit être après l'arrivée. | Essai n° 6 : refus « départ strictement après l'arrivée ». |
 
 ## Table de décision de l'annulation
 
@@ -62,4 +62,4 @@ Le journal de bord initial signale un oubli de l'arrondi supérieur pour les enf
 Avec une division entière arrondie vers le bas, un nombre impair d'enfants aurait occupé trop peu de places dans le calcul.
 La correction compte une place par adulte et arrondit le nombre d'enfants par paires vers le haut.
 La formule actuelle est `adultes + intdiv(max(0, enfants) + 1, 2)`.
-Cas de contrôle à exécuter : 1 adulte et 3 enfants nécessitent 3 places.
+Contrôle rejoué : 2 adultes et 5 enfants nécessitent 5 places; la demande pour Vanille est refusée.
