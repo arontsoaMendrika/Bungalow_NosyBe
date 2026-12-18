@@ -24,6 +24,10 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 | 5 | 18/12 11:57 | 1 | Ajout de `Affichage::refus` | `7a7cfbe` | Inclus dans les 15 essais du niveau 1 : 15/15 réussis | Branche `feature/affichage-refus`, fusionnée dans `dev` |
 | 6 | 18/12 12:01 | 1 | Ajout du contrôle de disponibilité R2 par requête SQL | `2915f8b` | Inclus dans les 15 essais du niveau 1 : 15/15 réussis | Branche `feature/disponibilite`, fusionnée dans `dev` |
 | 7 | 18/12 12:03 | 1 | Assemblage des contrôles de validité et de disponibilité dans `Devisateur` | `4b6dc8b` | Inclus dans les 15 essais du niveau 1 : 15/15 réussis | Branche `feature/devisateur-n1`, fusionnée dans `dev` |
+| 8 | 18/12 12:36 | 1 | Consignation des résultats des essais du niveau 1 dans `NOTES.md` | `609864a` | 15 essais réussis sur 15; borne de 30 nuits vérifiée en plus | Résultats HTTP consignés dans les notes |
+| 9 | 18/12 12:44 | 2 | Ajout des saisons, du coefficient week-end et du prix par nuit (R5, R6) | `64da6c8` | Essais du niveau 2 à confirmer | Branche `feature/saisons-prix`, fusionnée dans `dev` |
+| 10 | 18/12 12:48 | 2 | Ajout du calcul du séjour minimal (R7) | `23bfc48` | Essais du niveau 2 à confirmer | Branche `feature/sejour-minimal`, fusionnée dans `dev` |
+| 11 | 18/12 12:51 | 2 | Ajout des remises de durée et de fidélité (R8 à R10) | `5590112` | Essais du niveau 2 à confirmer | Branche `feature/remises`, fusionnée dans `dev` |
 
 ## Relectures croisées
 
@@ -39,6 +43,6 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 
 | Niveau | Étiquette Git | Hash |
 |---|---|---|
-| 1 | `niveau-1` | |
+| 1 | `niveau-1` | `c521853` |
 | 2 | `niveau-2` | |
 | 3 | `niveau-3` | |
