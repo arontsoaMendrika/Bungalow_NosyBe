@@ -55,6 +55,8 @@ La saison est déterminée par la nuit d'arrivée. Les bornes à tester sont 14,
 
 1. Deux séjours se chevauchent si `arrivee1 < depart2 ET arrivee2 < depart1`. Les deux comparaisons doivent être vraies : chacune vérifie que le séjour commence avant la fin de l'autre. Ainsi, `10 → 14` et `14 → 16` ne se chevauchent pas, tandis que `10 → 14` et `13 → 15` se chevauchent. C'est aussi la condition utilisée par la requête de disponibilité.
 2. Le départ du jour J n'occupe pas la nuit du jour J : le premier client quitte le bungalow le matin et le suivant peut y arriver l'après-midi. Refuser cette arrivée laisserait une nuit inutilisée. C'est comparable aux horaires de check-out et de check-in d'un hôtel.
+3. « Non cumulable » (R10) signifie que les deux remises sont calculées, mais seule la plus élevée est appliquée. Dans l'exemple C, la fidélité donne 8 % et la longue durée 10 % : on retient 10 %. « Non applicable » (R9) signifie que la remise fidélité n'est pas admissible pour le séjour. Dans l'exemple E, une nuit est en haute saison; la fidélité est donc exclue avant la comparaison.
+4. La taxe de séjour vaut `2 000 Ar × nombre d'adultes × min(nombre de nuits, 7)`. Elle ne s'applique pas aux enfants et n'est pas réduite par la remise. Par exemple, pour 2 adultes et 14 nuits, elle est de `2 000 × 2 × 7 = 28 000 Ar`.
 
 ## Bogue le plus instructif
 

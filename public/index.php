@@ -63,8 +63,11 @@ Flight::route('POST /devis', function () {
         page(['saisie' => $d, 'resultat' => Affichage::refus($r['erreurs'])]);
         return;
     }
-    // Niveau 1 : pas encore de devis, seulement un message.
-    page(['saisie' => $d, 'message' => ['type' => 'ok', 'texte' => 'Demande acceptable.']]);
+    page([
+        'saisie' => $d,
+        'resultat' => Affichage::resultatDevis($r['devis']),
+        'message' => ['type' => 'ok', 'texte' => 'Demande acceptable.'],
+    ]);
 });
 
 // ===== ROUTE /reserver : réservée à la personne B (niveau 3) =====
