@@ -2,7 +2,7 @@
 
 **Nom et prénom :** RKOTONDRATSIMA Mendrika Arontsoa
 **Numéro étudiant :** ETU004081
-**Binôme avec :**  Pas de binôme déclaré
+**Binôme avec :** Pas de binôme
 
 ## Mode d'emploi
 
@@ -37,7 +37,12 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 | 18 | 18/12 13:48 | Maintenance Git | Retrait des trailers Copilot de l'historique publié | `44c62d1` | Aucun jeu métier exécuté | Historique des branches et tags réécrit; hashes des journaux actualisés |
 | 19 | 18/12 13:58 | 3 | Calcul de la pénalité d'annulation (R13, R14) | `8d35c01` | Seuils de 14/7/2 et 28/14/4 jours : essais 4.7 non consignés | Branche `feature/penalite-annulation`, fusionnée dans `dev` par `639d01d` |
 | 20 | 18/12 14:02 | 3 | Annulation logique et route `POST /annuler/@id` | `12399bc` | Refus et calculs de remboursement : essais 4.7 non consignés | Branche `feature/annulation-route`, fusionnée dans `dev` par `61ee473` |
-| 21 | 18/12 14:13 | 3 | Réservation sûre avec `BEGIN IMMEDIATE` et route `POST /reserver` | `faaa99c` | Doublon et concurrence : essais 4.5/4.7 non consignés; `concurrence.php` absent | Branche `feature/reservation-sure`, fusionnée dans `dev` par `5c04841` |
+| 21 | 18/12 14:13 | 3 | Réservation sûre avec `BEGIN IMMEDIATE` et route `POST /reserver` | `faaa99c` | Essais navigateur confirmés globalement par l'utilisateur; détails du cas de doublon non précisés | Branche `feature/reservation-sure`, fusionnée dans `dev` par `5c04841` |
+| 22 | 18/12 14:25 | 3 | Ajout du script de preuve de concurrence | `50b5c88` | `php concurrence.php` : sans verrou 2 réservations; avec verrou, B est refusé pendant et après la transaction A; une seule réservation reste | Sortie du script rapportée et vérifiée |
+| 23 | 18/12 14:30 | 3 | Réponses aux questions 5, 6 et 7 dans `NOTES.md` | `110cf5d` | Relecture des seuils R13–R14, de la suppression logique et du verrouillage R15 | Réponses ajoutées et fusionnées dans `dev` |
+| 24 | 18/12 15:19 | 3 | Vérification des essais d'annulation et de réservation dans le navigateur | — (essais manuels) | L'utilisateur confirme que les essais navigateur fonctionnent; scénarios et résultats individuels non détaillés | Confirmation utilisateur; ne constitue pas un relevé chiffré de chaque cas 4.7 |
+| 25 | 18/12 15:34 | Bonus B | Ajout du déclencheur SQL anti-chevauchement | `d63c4d2` | Test SQLite temporaire : premier INSERT accepté, second refusé avec `CHEVAUCHEMENT`; une ligne de test conservée | Branche `feature/bonus-declencheur`, fusionnée dans `dev` par `9eec86e` |
+| 26 | 18/12 15:36 | Documentation | Mise à jour des journaux selon l'état du niveau 3 et du bonus | À renseigner après commit | État et validations consignés sans inventer les détails manquants | `git diff --check`; hashes contrôlés |
 
 ## Relectures croisées
 
@@ -55,4 +60,4 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 |---|---|---|
 | 1 | `niveau-1` | `442557f` |
 | 2 | `niveau-2` | `9098727` |
-| 3 | `niveau-3` | |
+| 3 | `niveau-3` | `473f5a0` |

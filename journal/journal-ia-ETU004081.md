@@ -2,7 +2,7 @@
 
 **Nom et prénom :** RKOTONDRATSIMA Mendrika Arontsoa
 **Numéro étudiant :** ETU004081
-**Binôme avec :** Pas de binôme déclaré
+**Binôme avec :** Pas de binôme
 
 ## Règle
 
@@ -27,7 +27,11 @@ Copiez ce modèle sous le nom `journal-ia-ETU` suivi de **votre** numéro, par e
 | 7 | 18/12 13:16 | Copilot SDK dans VS Code | Aider à exécuter les cas 3.7 du niveau 2 et vérifier les journaux selon les résultats | Gardée | Exécution des cas A–H et des 3 tests de séjour minimal; suppression d'un appel `page()` en double | 12/12 cas réussis, valeurs de devis conformes et une seule page HTML par réponse | `0d04efb` |
 | 8 | 18/12 13:39 | Copilot SDK dans VS Code | Rédiger dans `NOTES.md` les réponses aux questions 3 et 4 de la section 3.7bis | Gardée | Ajout d'explications sur les remises et la taxe de séjour | Réponse comparée aux règles R9 à R11 et aux exemples du sujet | `41a151e` |
 | 9 | 18/12 13:48 | Copilot SDK dans VS Code | Retirer les trailers Copilot de l'historique Git publié | Gardée | Réécriture des branches et tags; actualisation des hashes du journal | Aucun trailer restant dans l'historique; contributeur vérifié avec `git shortlog`; refs distantes vérifiées | `44c62d1` |
-| 10 | 18/12 14:15 | Copilot SDK dans VS Code | Compléter les journaux selon l'état actuel du niveau 3 sans créer de commit ni faire de merge | Gardée | Ajout des commits 4.1–4.4 déjà présents dans `dev`; tests et tâches non confirmés laissés à faire | Historique Git vérifié; aucun résultat de test 4.5/4.7 ni tag 3 attesté | À compléter après commit |
+| 10 | 18/12 14:15 | Copilot SDK dans VS Code | Compléter les journaux selon l'état du niveau 3 sans créer de commit ni faire de merge | Gardée | Ajout des commits 4.1–4.4; essais non confirmés à ce moment-là | Historique Git vérifié | `9ba205e` |
+| 11 | 18/12 14:31 | Copilot SDK dans VS Code | Expliquer comment rédiger les réponses aux questions 5, 6 et 7 du niveau 3 | Gardée | Réponses ajoutées dans `NOTES.md` : saison et pénalité, conservation de la trace d'annulation, course critique et `BEGIN IMMEDIATE` | Réponses comparées aux règles du sujet; commit `110cf5d` | `110cf5d` |
+| 12 | 18/12 15:19 | Copilot SDK dans VS Code | Obtenir les étapes de vérification navigateur du niveau 3 puis confirmer les résultats exécutés | Gardée | Exécution rapportée de `php concurrence.php`; confirmation que les essais navigateur fonctionnent | Sortie de concurrence conforme; cas navigateur précis non détaillés | `50b5c88` |
+| 13 | 18/12 15:36 | Copilot SDK dans VS Code | Compléter les journaux et les notes selon l'état actuel du niveau 3 et du bonus | Gardée | État du projet actualisé; preuves rapportées distinguées des essais vérifiés sur base temporaire | Diff vérifié; validation SQLite du déclencheur effectuée | À compléter après commit |
+| 14 | 18/12, heure non précisée | Claude (modèle non précisé) | Aider aux tâches de niveau 2 attribuées à B : remises et fidélité (R8–R10), taxe et acompte (R11–R12), calcul complet du devis | Utilisée | Aide pour les explications et la proposition de code; détails des adaptations personnelles non consignés | Les essais du niveau 2 sont consignés à 12/12 réussis; commits associés vérifiés | `fdff2a6` / `1372e7a` / `fe00771` |
 
 ## Bilan personnel (trois à cinq lignes)
 
